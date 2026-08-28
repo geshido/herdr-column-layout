@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+*.log
+*.tgz
+.DS_Store
+
+# Local implementation notes are not part of the public distribution.
+docs/plans/

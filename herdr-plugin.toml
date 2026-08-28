@@ -1,0 +1,54 @@
+id = "geshido.column-layout"
+name = "Column Layout"
+version = "0.1.0"
+min_herdr_version = "0.8.2"
+description = "wmii-inspired column-oriented pane management with live PTY preservation"
+platforms = ["macos", "linux"]
+
+[[actions]]
+id = "move-left"
+title = "Move pane left between columns"
+contexts = ["workspace"]
+command = ["node", "src/main.js", "move-left"]
+
+[[actions]]
+id = "move-right"
+title = "Move pane right between columns"
+contexts = ["workspace"]
+command = ["node", "src/main.js", "move-right"]
+
+[[actions]]
+id = "move-up"
+title = "Move pane up inside column"
+contexts = ["workspace"]
+command = ["node", "src/main.js", "move-up"]
+
+[[actions]]
+id = "move-down"
+title = "Move pane down inside column"
+contexts = ["workspace"]
+command = ["node", "src/main.js", "move-down"]
+
+[[actions]]
+id = "rebuild-1"
+title = "Rebuild tab into 1 column"
+contexts = ["workspace"]
+command = ["node", "src/main.js", "rebuild-1"]
+
+[[actions]]
+id = "rebuild-2"
+title = "Rebuild tab into 2 columns"
+contexts = ["workspace"]
+command = ["node", "src/main.js", "rebuild-2"]
+
+[[actions]]
+id = "rebuild-3"
+title = "Rebuild tab into 3 columns"
+contexts = ["workspace"]
+command = ["node", "src/main.js", "rebuild-3"]
+
+[[actions]]
+id = "rebuild-4"
+title = "Rebuild tab into 4 columns"
+contexts = ["workspace"]
+command = ["node", "src/main.js", "rebuild-4"]

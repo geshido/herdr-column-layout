@@ -1,0 +1,24 @@
+{
+  "name": "herdr-column-layout",
+  "version": "0.1.0",
+  "private": true,
+  "description": "wmii-inspired column-oriented pane management for Herdr",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/geshido/herdr-column-layout.git"
+  },
+  "keywords": [
+    "herdr",
+    "wmii",
+    "terminal",
+    "tiling",
+    "pane-management"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
